@@ -1,8 +1,8 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Inter&amp;weight=600&amp;size=30&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=55&amp;color=C92A4B&amp;duration=3200&amp;lines=Hi%2C+I%27m+Tanish+Banota%21;Computer+Science+%40+Rutgers;Software+Engineering+%26+Data+Analytics" alt="Hi, I'm Tanish Banota. I study computer science at Rutgers and am interested in software engineering and data analytics." />
+  <img src="https://readme-typing-svg.demolab.com/?font=Inter&amp;weight=600&amp;size=30&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=55&amp;color=C92A4B&amp;duration=3200&amp;lines=Hi%2C+I%27m+Tanish+Banota%21;Computer+Science+and+Data+Science+%40+Rutgers;Software+Engineering+%26+Data+Analytics" alt="Hi, I'm Tanish Banota. I study computer science at Rutgers and am interested in software engineering and data analytics." />
 </h1>
 
-<p align="center"><strong>Computer Science at Rutgers University · Class of 2029</strong><br />
+<p align="center"><strong>Computer Science & Data Science at Rutgers University · Class of 2029</strong><br />
 Open to software engineering and data analyst internships</p>
 
 <p align="center">
@@ -12,9 +12,9 @@ Open to software engineering and data analyst internships</p>
 
 ## About me
 
-- **Research Assistant at Rutgers.** I analyze student interviews to understand how students respond to early academic support in introductory computer science courses.
-- **Teaching Assistant for CS111 and CS112.** I help students work through core programming and data structures concepts and create coding assignments for 400+ students.
+- **Teaching Assistant for CS111 and CS112.** I help students work through core programming and data structures concepts and create coding assignments for 800+ students.
 - **USACS Education Chair.** I organize events that connect Rutgers CS students with faculty, researchers, and alumni.
+- **Research Assistant at Rutgers.** I analyzed student interviews to understand how students respond to early academic support in introductory computer science courses.
 
 ## Featured projects
 
